@@ -68,7 +68,7 @@ group :test do
 end
 
 # Auth0 provider for OmniAuth 
-gem "omniauth-auth0", "~> 3.0"
+gem "omniauth-auth0", "~> 3.2"
 # Required to prevent CSRF token errors during the login redirect
 gem "omniauth-rails_csrf_protection"
 gem "dotenv-rails", groups: [:development, :test]
